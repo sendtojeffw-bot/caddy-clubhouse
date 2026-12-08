@@ -1,0 +1,15 @@
+html, body { margin: 0; height: 100%; background: #f6f3ea; overflow: hidden; }
+#app { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #f6f3ea; }
+#splash {
+  position: fixed; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  background: #f6f3ea; color: #1e5b3a; font: 600 14px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  transition: opacity .35s ease;
+}
+#splash.gone { opacity: 0; pointer-events: none; }
+#splash img { width: 200px; height: auto; }
+#splash .slogan { letter-spacing: .18em; text-transform: uppercase; font-size: 13px; }
+.dots { display: flex; gap: 6px; }
+.dots span { width: 8px; height: 8px; border-radius: 50%; background: #1e5b3a; opacity: .25; animation: pulse 1s infinite ease-in-out; }
+.dots span:nth-child(2) { animation-delay: .15s; } .dots span:nth-child(3) { animation-delay: .3s; }
+@keyframes pulse { 50% { opacity: 1; transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .dots span { animation: none; opacity: .6; } #splash { transition: none; } }
