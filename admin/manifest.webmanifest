@@ -5,7 +5,7 @@
   "start_url": "/admin/",
   "scope": "/admin/",
   "display": "standalone",
-  "background_color": "#f6f3ea",
+  "background_color": "#ffffff",
   "theme_color": "#1e5b3a",
   "icons": [
     {
